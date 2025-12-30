@@ -26,58 +26,58 @@ description: "Task list template for feature implementation"
 
 **目的**: 项目初始化和基本结构
 
-- [ ] T001 创建项目根目录结构和 pnpm-workspace.yaml
-- [ ] T002 配置 .npmrc 使用阿里镜像源
-- [ ] T003 初始化根 package.json (包含 engines 字段限制 node >=18) 并安装基础开发依赖 (typescript, biome, vitest)
-- [ ] T004 配置根目录 biome.json
-- [ ] T005 配置根目录 tsconfig.base.json
-- [ ] T022 配置 Vitest 根配置并添加示例测试
+- [x] T001 创建项目根目录结构和 pnpm-workspace.yaml
+- [x] T002 配置 .npmrc 使用阿里镜像源
+- [x] T003 初始化根 package.json (包含 engines 字段限制 node >=18) 并安装基础开发依赖 (typescript, biome, vitest)
+- [x] T004 配置根目录 biome.json
+- [x] T005 配置根目录 tsconfig.base.json
+- [x] T022 配置 Vitest 根配置并添加示例测试
 
 ## 阶段 2: 基础 (阻塞性前置条件)
 
 **目的**: 在任何用户故事实施前必须完成的核心基础设施
 
-- [ ] T006 [US1] 验证 pnpm install 和镜像源配置 (手动或脚本验证)
+- [x] T006 [US1] 验证 pnpm install 和镜像源配置 (手动或脚本验证)
 
 ## 阶段 3: 用户故事 1 - Monorepo 结构与镜像源配置 (P1)
 
 **目标**: 建立工作区和镜像源
 **独立测试**: `pnpm install` 成功且速度快，目录结构正确
 
-- [ ] T007 [US1] 创建 apps/ 和 packages/ 目录占位符
-- [ ] T008 [US1] 在根 package.json 中添加基础脚本 (dev, build, test, lint)
+- [x] T007 [US1] 创建 apps/ 和 packages/ 目录占位符
+- [x] T008 [US1] 在根 package.json 中添加基础脚本 (dev, build, test, lint)
 
 ## 阶段 4: 用户故事 2 - 前端框架初始化 (P2)
 
 **目标**: 初始化 Vue 3 + Vite + Pinia + Element Plus 应用
 **独立测试**: `pnpm dev:frontend` 启动欢迎页
 
-- [ ] T009 [US2] 使用 Vite 初始化 apps/frontend (Vue 3 + TS)
-- [ ] T010 [US2] 安装前端依赖 (pinia, element-plus, sass 等)
-- [ ] T011 [US2] 配置 apps/frontend/vite.config.ts (别名, 插件)
-- [ ] T012 [US2] 配置 apps/frontend/tsconfig.json 继承根配置
-- [ ] T013 [US2] 创建基础 Vue 组件和 Pinia store 示例
-- [ ] T014 [US2] 集成 Element Plus 并创建示例页面
-- [ ] T015 [US2] 在根 package.json 添加 dev:frontend 脚本
+- [x] T009 [US2] 使用 Vite 初始化 apps/frontend (Vue 3 + TS)
+- [x] T010 [US2] 安装前端依赖 (pinia, element-plus, sass 等)
+- [x] T011 [US2] 配置 apps/frontend/vite.config.ts (别名, 插件)
+- [x] T012 [US2] 配置 apps/frontend/tsconfig.json 继承根配置
+- [x] T013 [US2] 创建基础 Vue 组件和 Pinia store 示例
+- [x] T014 [US2] 集成 Element Plus 并创建示例页面
+- [x] T015 [US2] 在根 package.json 添加 dev:frontend 脚本
 
 ## 阶段 5: 用户故事 3 - 后端框架初始化 (P2)
 
 **目标**: 初始化 Node.js + Express + TypeScript 应用
 **独立测试**: `pnpm dev:backend` 响应健康检查
 
-- [ ] T016 [US3] 初始化 apps/backend (package.json)
-- [ ] T017 [US3] 安装后端依赖 (express, cors, dotenv) 和开发依赖 (tsx, @types/node, @types/express)
-- [ ] T018 [US3] 配置 apps/backend/tsconfig.json
-- [ ] T019 [US3] 创建 apps/backend/src/index.ts 和基础 Express 应用结构
-- [ ] T020 [US3] 实现健康检查接口 (GET /)
-- [ ] T021 [US3] 在根 package.json 添加 dev:backend 脚本
+- [x] T016 [US3] 初始化 apps/backend (package.json)
+- [x] T017 [US3] 安装后端依赖 (express, cors, dotenv) 和开发依赖 (tsx, @types/node, @types/express)
+- [x] T018 [US3] 配置 apps/backend/tsconfig.json
+- [x] T019 [US3] 创建 apps/backend/src/index.ts 和基础 Express 应用结构
+- [x] T020 [US3] 实现健康检查接口 (GET /)
+- [x] T021 [US3] 在根 package.json 添加 dev:backend 脚本
 
 ## 阶段 6: 收尾与跨领域关注点
 
 **目的**: 最终集成检查和清理
 
-- [ ] T023 运行全量 lint 和 test 确保通过
-- [ ] T024 更新 README.md (基于 quickstart.md)
+- [x] T023 运行全量 lint 和 test 确保通过
+- [x] T024 更新 README.md (基于 quickstart.md)
 
 ## 依赖关系
 
