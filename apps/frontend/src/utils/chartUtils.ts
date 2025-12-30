@@ -23,3 +23,39 @@ export const transformDataForChart = (data: any[], xAxis: string, yAxis: string)
     seriesData,
   };
 };
+
+export const getChartOption = (
+  xAxisData: any[],
+  seriesData: number[],
+  chartType: 'bar' | 'line',
+  xAxisLabel: string,
+  yAxisLabel: string
+) => {
+  return {
+    tooltip: {
+      trigger: 'axis',
+    },
+    xAxis: {
+      type: 'category',
+      data: xAxisData,
+      name: xAxisLabel,
+      nameLocation: 'middle',
+      nameGap: 30,
+    },
+    yAxis: {
+      type: 'value',
+      name: yAxisLabel,
+      axisLabel: {
+        color: (value: number) => {
+          return value > 100 ? '#F56C6C' : '#333';
+        },
+      },
+    },
+    series: [
+      {
+        data: seriesData,
+        type: chartType,
+      },
+    ],
+  };
+};

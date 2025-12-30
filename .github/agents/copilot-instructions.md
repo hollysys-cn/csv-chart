@@ -3,6 +3,8 @@
 Auto-generated from all feature plans. Last updated: 2025-12-30
 
 ## Active Technologies
+- TypeScript ~5.9.3, Vue 3.5.24 + ECharts ^6.0.0, Element Plus ^2.13.0 (001-highlight-yaxis-red)
+- N/A (纯前端展示逻辑) (001-highlight-yaxis-red)
 
 - Node.js >= 18, TypeScrip + Vue 3, Express, Vite, Pinia, Element Plus, Biome, Vites (001-monorepo-setup)
 
@@ -22,9 +24,10 @@ tests/
 Node.js >= 18, TypeScrip: Follow standard conventions
 
 ## Recent Changes
-- 002-csv-visualization: Added [if applicable, e.g., PostgreSQL, CoreData, files or N/A]
+- 001-highlight-yaxis-red: Added TypeScript ~5.9.3, Vue 3.5.24 + ECharts ^6.0.0, Element Plus ^2.13.0
+- 001-highlight-yaxis-red: Added TypeScript ~5.9.3, Vue 3.5.24 + ECharts ^6.0.0, Element Plus ^2.13.0
+- 001-highlight-yaxis-red: Added TypeScript ~5.9.3, Vue 3.5.24 + ECharts ^6.0.0, Element Plus ^2.13.0
 
-- 001-monorepo-setup: Added Node.js >= 18, TypeScrip + Vue 3, Express, Vite, Pinia, Element Plus, Biome, Vites
 
 <!-- MANUAL ADDITIONS START -->
 <!-- MANUAL ADDITIONS END -->

@@ -5,6 +5,7 @@
 <script setup lang="ts">
 import { ref, onMounted, watch, onUnmounted } from 'vue';
 import * as echarts from 'echarts';
+import { getChartOption } from '../utils/chartUtils';
 
 const props = defineProps<{
   xAxisData: any[];
@@ -27,28 +28,13 @@ const initChart = () => {
 const updateChart = () => {
   if (!chartInstance) return;
 
-  const option = {
-    tooltip: {
-      trigger: 'axis',
-    },
-    xAxis: {
-      type: 'category',
-      data: props.xAxisData,
-      name: props.xAxisLabel,
-      nameLocation: 'middle',
-      nameGap: 30,
-    },
-    yAxis: {
-      type: 'value',
-      name: props.yAxisLabel,
-    },
-    series: [
-      {
-        data: props.seriesData,
-        type: props.chartType,
-      },
-    ],
-  };
+  const option = getChartOption(
+    props.xAxisData,
+    props.seriesData,
+    props.chartType,
+    props.xAxisLabel,
+    props.yAxisLabel
+  );
 
   chartInstance.setOption(option);
 };
