@@ -5,6 +5,7 @@
 <script setup lang="ts">
 import { ref, onMounted, watch, onUnmounted } from 'vue';
 import * as echarts from 'echarts';
+import { transformSeriesDataWithHighlight } from '../utils/chartUtils';
 
 const props = defineProps<{
   xAxisData: any[];
@@ -44,7 +45,7 @@ const updateChart = () => {
     },
     series: [
       {
-        data: props.seriesData,
+        data: transformSeriesDataWithHighlight(props.seriesData),
         type: props.chartType,
       },
     ],

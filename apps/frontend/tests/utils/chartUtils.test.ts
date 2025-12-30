@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { transformDataForChart, isNumericColumn } from '../../src/utils/chartUtils';
+import { transformDataForChart, isNumericColumn, transformSeriesDataWithHighlight } from '../../src/utils/chartUtils';
 
 describe('chartUtils', () => {
   const data = [
@@ -34,4 +34,40 @@ describe('chartUtils', () => {
       expect(result.seriesData).toEqual([10, 20, 30]);
     });
   });
+
+  describe('transformSeriesDataWithHighlight', () => {
+    it('should return number for values <= 100', () => {
+      const input = [50, 100, 0, -10];
+      const result = transformSeriesDataWithHighlight(input);
+      expect(result).toEqual([50, 100, 0, -10]);
+    });
+
+    it('should return object with red itemStyle for values > 100', () => {
+      const input = [101, 150, 200];
+      const result = transformSeriesDataWithHighlight(input);
+      expect(result).toEqual([
+        { value: 101, itemStyle: { color: 'red' } },
+        { value: 150, itemStyle: { color: 'red' } },
+        { value: 200, itemStyle: { color: 'red' } },
+      ]);
+    });
+
+    it('should handle mixed values correctly', () => {
+      const input = [50, 150, 100, 101];
+      const result = transformSeriesDataWithHighlight(input);
+      expect(result).toEqual([
+        50,
+        { value: 150, itemStyle: { color: 'red' } },
+        100,
+        { value: 101, itemStyle: { color: 'red' } },
+      ]);
+    });
+
+    it('should handle empty array', () => {
+      const input: number[] = [];
+      const result = transformSeriesDataWithHighlight(input);
+      expect(result).toEqual([]);
+    });
+  });
 });
+
