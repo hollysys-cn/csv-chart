@@ -124,3 +124,10 @@ dist
 .vscode/
 *.swp
 *.swo
+
+# Uploads
+uploads/
+
+# SQLite
+*.db
+*.db-journal

@@ -1,0 +1,13 @@
+Date,Product,Category,Sales,Quantity,Profit
+2023-01-01,Laptop,Electronics,1200,5,200
+2023-01-02,Mouse,Electronics,25,10,5
+2023-01-03,Keyboard,Electronics,45,8,15
+2023-01-04,Monitor,Electronics,300,4,50
+2023-01-05,Chair,Furniture,150,6,30
+2023-01-06,Desk,Furniture,400,2,80
+2023-01-07,Phone,Electronics,800,3,150
+2023-01-08,Headphones,Electronics,100,15,25
+2023-01-09,Lamp,Furniture,60,12,20
+2023-01-10,Tablet,Electronics,500,7,100
+2023-01-11,Printer,Electronics,250,3,40
+2023-01-12,Bookshelf,Furniture,120,4,25
