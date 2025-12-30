@@ -22,6 +22,7 @@ tests/
 Node.js >= 18, TypeScrip: Follow standard conventions
 
 ## Recent Changes
+- 002-csv-visualization: Added [if applicable, e.g., PostgreSQL, CoreData, files or N/A]
 
 - 001-monorepo-setup: Added Node.js >= 18, TypeScrip + Vue 3, Express, Vite, Pinia, Element Plus, Biome, Vites
 

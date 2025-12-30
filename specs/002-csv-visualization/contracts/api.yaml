@@ -1,0 +1,77 @@
+openapi: 3.0.0
+info:
+  title: CSV 可视化 API
+  version: 1.0.0
+  description: 用于 CSV 文件管理的 API。
+
+paths:
+  /files/upload:
+    post:
+      summary: 上传 CSV 文件
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+      responses:
+        '201':
+          description: 文件上传成功
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FileMetadata'
+        '400':
+          description: 文件无效（非 CSV 或太大）
+
+  /files:
+    get:
+      summary: 列出所有上传的文件
+      responses:
+        '200':
+          description: 文件列表
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/FileMetadata'
+
+  /files/{id}/content:
+    get:
+      summary: 下载文件内容
+      parameters:
+        - in: path
+          name: id
+          schema:
+            type: string
+          required: true
+          description: 文件 ID
+      responses:
+        '200':
+          description: 文件内容
+          content:
+            text/csv:
+              schema:
+                type: string
+        '404':
+          description: 文件未找到
+
+components:
+  schemas:
+    FileMetadata:
+      type: object
+      properties:
+        id:
+          type: string
+        originalName:
+          type: string
+        size:
+          type: integer
+        createdAt:
+          type: string
+          format: date-time
