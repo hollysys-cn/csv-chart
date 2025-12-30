@@ -59,7 +59,7 @@ Sync Impact Report
 
 - 前端：Vue 3、TypeScript、Element Plus、Echarts、Axios、Vite
 - 后端：Node.js、TypeScript、Express/Koa、Prisma、SQLite/PostgreSQL
-- 工具链：ESLint、Prettier、Jest/Vitest、pnpm
+- 工具链：Biome (或 ESLint/Prettier)、Vitest、pnpm
 - 依赖需优先选用 MIT/Apache 协议，国内镜像源优先
 - 代码、文档、界面均使用简体中文
 

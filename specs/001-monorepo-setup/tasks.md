@@ -28,9 +28,10 @@ description: "Task list template for feature implementation"
 
 - [ ] T001 创建项目根目录结构和 pnpm-workspace.yaml
 - [ ] T002 配置 .npmrc 使用阿里镜像源
-- [ ] T003 初始化根 package.json 并安装基础开发依赖 (typescript, biome, vitest)
+- [ ] T003 初始化根 package.json (包含 engines 字段限制 node >=18) 并安装基础开发依赖 (typescript, biome, vitest)
 - [ ] T004 配置根目录 biome.json
-- [ ] T005 配置根目录 tsconfig.base.json (如果需要)
+- [ ] T005 配置根目录 tsconfig.base.json
+- [ ] T022 配置 Vitest 根配置并添加示例测试
 
 ## 阶段 2: 基础 (阻塞性前置条件)
 
@@ -75,7 +76,6 @@ description: "Task list template for feature implementation"
 
 **目的**: 最终集成检查和清理
 
-- [ ] T022 配置 Vitest 根配置并添加示例测试
 - [ ] T023 运行全量 lint 和 test 确保通过
 - [ ] T024 更新 README.md (基于 quickstart.md)
 
