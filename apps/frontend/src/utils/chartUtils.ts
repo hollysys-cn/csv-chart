@@ -23,3 +23,17 @@ export const transformDataForChart = (data: any[], xAxis: string, yAxis: string)
     seriesData,
   };
 };
+
+export const transformSeriesDataWithHighlight = (data: number[]) => {
+  return data.map((value) => {
+    if (value > 100) {
+      return {
+        value,
+        itemStyle: {
+          color: 'red',
+        },
+      };
+    }
+    return value;
+  });
+};
